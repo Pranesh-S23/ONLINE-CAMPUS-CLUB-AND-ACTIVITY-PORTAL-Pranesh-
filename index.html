@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online Campus Club and Activity Portal">
+  <title>CampusConnect | Clubs & Activities</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #182238;
+      background: #f5f7fc;
+      line-height: 1.6;
+    }
+    header {
+      background: #172554;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .logo { font-size: 1.35rem; font-weight: 800; letter-spacing: .3px; }
+    .logo span { color: #67e8f9; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-weight: 600; font-size: .95rem; }
+    nav a:hover { color: #67e8f9; }
+    .hero {
+      padding: 76px 7% 70px;
+      color: white;
+      background: linear-gradient(120deg, #1e3a8a, #4338ca 60%, #0891b2);
+    }
+    .hero-content { max-width: 760px; }
+    .eyebrow { color: #a5f3fc; text-transform: uppercase; letter-spacing: 2px; font-size: .8rem; font-weight: 700; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.12; margin: 12px 0; }
+    .hero p { max-width: 620px; color: #e0e7ff; font-size: 1.08rem; }
+    .button {
+      display: inline-block; border: 0; border-radius: 8px; padding: 12px 20px;
+      background: #67e8f9; color: #082f49; font-weight: 800; text-decoration: none;
+      cursor: pointer; margin-top: 12px;
+    }
+    .button:hover { background: #a5f3fc; }
+    main { width: min(1100px, 86%); margin: 42px auto; }
+    section { margin-bottom: 52px; }
+    .section-heading { margin-bottom: 20px; }
+    .section-heading h2 { margin: 0; color: #172554; font-size: 1.8rem; }
+    .section-heading p { margin: 5px 0 0; color: #64748b; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .card {
+      background: white; border: 1px solid #e2e8f0; border-radius: 14px;
+      padding: 22px; box-shadow: 0 5px 18px rgba(15, 23, 42, .05);
+    }
+    .card .emoji { font-size: 2rem; }
+    .card h3 { margin: 8px 0 5px; color: #1e3a8a; }
+    .card p { margin: 0; color: #64748b; font-size: .95rem; }
+    .event-date { color: #0891b2; font-weight: 800; font-size: .85rem; }
+    .event-card h3 { margin-top: 5px; }
+    .join {
+      background: #e0f2fe; border: 1px solid #bae6fd; border-radius: 16px;
+      padding: 28px;
+    }
+    form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    label { display: block; font-size: .9rem; font-weight: 700; margin-bottom: 5px; }
+    input, select, textarea {
+      width: 100%; padding: 11px 12px; border: 1px solid #cbd5e1;
+      border-radius: 8px; background: white; font: inherit;
+    }
+    textarea { min-height: 85px; resize: vertical; }
+    .full { grid-column: 1 / -1; }
+    form .button { margin-top: 0; width: fit-content; }
+    #message { margin: 12px 0 0; color: #166534; font-weight: 700; }
+    footer { text-align: center; padding: 24px; background: #172554; color: #cbd5e1; }
+    @media (max-width: 600px) {
+      header { align-items: flex-start; }
+      nav { gap: 12px; }
+      .hero { padding-top: 55px; }
+      form { grid-template-columns: 1fr; }
+      .full { grid-column: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Campus<span>Connect</span></div>
+    <nav aria-label="Main navigation">
+      <a href="#clubs">Clubs</a>
+      <a href="#activities">Activities</a>
+      <a href="#join">Join Us</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Discover • Participate • Grow</div>
+      <h1>Your campus life, all in one place.</h1>
+      <p>Find student clubs, explore upcoming activities, and connect with people who share your interests. Make every campus moment count.</p>
+      <a class="button" href="#clubs">Explore Clubs</a>
+    </div>
+  </div>
+
+  <main>
+    <section id="clubs">
+      <div class="section-heading">
+        <h2>Explore Our Clubs</h2>
+        <p>Choose a community, learn something new, and build your skills.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="emoji">💻</div>
+          <h3>Tech & Coding Club</h3>
+          <p>Learn programming, build projects, and take part in coding challenges.</p>
+        </article>
+        <article class="card">
+          <div class="emoji">🤖</div>
+          <h3>AI & Innovation Club</h3>
+          <p>Explore artificial intelligence, robotics, and creative technology.</p>
+        </article>
+        <article class="card">
+          <div class="emoji">🎨</div>
+          <h3>Arts & Photography</h3>
+          <p>Share your creativity through art, design, photography, and media.</p>
+        </article>
+        <article class="card">
+          <div class="emoji">🌱</div>
+          <h3>Green Campus Club</h3>
+          <p>Join environmental campaigns and make the campus more sustainable.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="activities">
+      <div class="section-heading">
+        <h2>Upcoming Activities</h2>
+        <p>Keep an eye on events happening around your campus.</p>
+      </div>
+      <div class="cards">
+        <article class="card event-card">
+          <div class="event-date">DECEMBER 05 • 10:00 AM</div>
+          <h3>Web Design Workshop</h3>
+          <p>Learn the basics of creating attractive and responsive webpages.</p>
+        </article>
+        <article class="card event-card">
+          <div class="event-date">DECEMBER 12 • 02:00 PM</div>
+          <h3>AI Project Showcase</h3>
+          <p>Discover student projects and share ideas for future innovations.</p>
+        </article>
+        <article class="card event-card">
+          <div class="event-date">DECEMBER 18 • 09:30 AM</div>
+          <h3>Campus Clean-Up Drive</h3>
+          <p>Work together to create a cleaner and greener learning environment.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="join" class="join">
+      <div class="section-heading">
+        <h2>Join a Club</h2>
+        <p>Enter your details to register your interest. This demo form does not send data to a server.</p>
+      </div>
+      <form id="joinForm">
+        <div>
+          <label for="studentName">Student Name</label>
+          <input id="studentName" name="studentName" type="text" placeholder="Enter your name" required>
+        </div>
+        <div>
+          <label for="studentEmail">Email Address</label>
+          <input id="studentEmail" name="studentEmail" type="email" placeholder="name@example.com" required>
+        </div>
+        <div>
+          <label for="department">Department</label>
+          <input id="department" name="department" type="text" placeholder="e.g. CSE" required>
+        </div>
+        <div>
+          <label for="club">Choose a Club</label>
+          <select id="club" name="club" required>
+            <option value="">Select a club</option>
+            <option>Tech & Coding Club</option>
+            <option>AI & Innovation Club</option>
+            <option>Arts & Photography</option>
+            <option>Green Campus Club</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="reason">Why would you like to join? (Optional)</label>
+          <textarea id="reason" name="reason" placeholder="Tell us briefly about your interest"></textarea>
+        </div>
+        <div class="full">
+          <button class="button" type="submit">Submit Interest</button>
+        </div>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 CampusConnect | Online Campus Club and Activity Portal</p>
+  </footer>
+
+  <script>
+    document.getElementById("joinForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const name = document.getElementById("studentName").value.trim();
+      const club = document.getElementById("club").value;
+      document.getElementById("message").textContent =
+        `Thank you, ${name}! Your interest in the ${club} has been recorded for this demo.`;
+      this.reset();
+    });
+  </script>
+</body>
+</html>
